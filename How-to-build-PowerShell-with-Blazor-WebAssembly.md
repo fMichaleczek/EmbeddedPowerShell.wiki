@@ -9,7 +9,7 @@
 git clone --recursive --quiet https://github.com/fMichaleczek/EmbeddedPowerShell.git
 
 # Download Microsoft Management Infrastructure source code
-git clone --recursive --quiet https://github.com/PowerShell/MMI.git EmbeddedPowerShell/src/Microsoft.Management.Infrastructure
+git clone --recursive --quiet https://github.com/PowerShell/MMI.git EmbeddedPowerShell/demos/Blazor/Microsoft.Management.Infrastructure
 
 # Windows > Additional Step : Force MSBuild property IsWindows to false
 $propsPath = 'EmbeddedPowerShell/PowerShell.Common.props'
@@ -22,6 +22,6 @@ Start-PSBootstrap
 Start-PSBuild
 
 # Run PowerShell Blazor WebAssembly
-cd src/pwsh-blazor-wasm
+cd demos/Blazor/powershell-blazor-wasm-demo
 dotnet run
 ```
